@@ -1,0 +1,12 @@
+--index-url https://pip-repo.devfu.com.au
+devfu~=0.0.106
+cryptography
+Flask<3.0.0
+Flask-Cors~=5.0.1
+Flask-JWT
+SQLAlchemy>=1.4.0,<2.0.0
+tzlocal~=5.3.1
+git+https://github.com/pybluez/pybluez.git#egg=pybluez
+pillow==11.1.0
+pypng
+packbits
